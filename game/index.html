@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Neon Strikers — Pocket League Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1220; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    max-height: 100vh;
+    background: #1d2b45;
+    image-rendering: auto;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
